@@ -42,7 +42,7 @@ body {
     display:none;
     position:absolute;
     top:0.9em;
-    right:4.2em;
+    right:1em;
     width:2.2em;
     height:2.2em;
     padding:0;
@@ -148,6 +148,16 @@ body {
 
     .headerimg {
         max-width:35%;
+    }
+
+    .carticon {
+        left: 0.8em;
+        right: auto;
+    }
+
+    .cartdropdown {
+        left: 0.8em;
+        right: auto;
     }
 
     .navbar {
