@@ -33,7 +33,7 @@
             opacity:0.95;
         }
     </style>
-    <link rel="preload" href="styles_main.css?id=34987546" as="style" onload="this.rel='stylesheet'">
+    <link rel="preload" href="styles_main.css?id=34987548" as="style" onload="this.rel='stylesheet'">
     <meta charset="UTF-8">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
@@ -58,7 +58,8 @@
     <div class="mainframe">
         <div class="topbox">
             <a href="https://neverhomenyc.com/"><img class="headerimg" src="nh_logo.webp"/></a>
-                        <div class="navbar">
+                        <button class="navtoggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                        <div class="navbar" id="navbarMenu">
                 <ul>
                     <li><a style="font-family:'Archivo Black', Helvetica, Arial, sans-serif;" href="https://neverhomenyc.com/about">ABOUT</a></li>
                     <li><a style="font-family:'Archivo Black', Helvetica, Arial, sans-serif;" href="https://neverhomenyc.com/">MUSIC</a></li>
@@ -98,6 +99,7 @@ NEVERHOME is an alternative Latin-rock band operating in New York City since 202
         </div>
     </div>
     <script src="event_scripts.js"></script>
+    <script src="nav_toggle.js"></script>
     <script src="cart_widget.js?v=20260816b"></script>
 </body>
 </html>
