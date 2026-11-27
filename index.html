@@ -65,7 +65,7 @@
             opacity:0.95;
         }
     </style>
-    <link rel="preload" href="styles_main.css?id=34987546" as="style" onload="this.rel='stylesheet'">
+    <link rel="preload" href="styles_main.css?id=34987547" as="style" onload="this.rel='stylesheet'">
     <meta charset="UTF-8">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
@@ -90,7 +90,8 @@
     <div class="mainframe">
         <div class="topbox">
             <a href="https://neverhomenyc.com/"><img class="headerimg" src="nh_logo.webp"/></a>
-                        <div class="navbar">
+                        <button class="navtoggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                        <div class="navbar" id="navbarMenu">
                 <ul>
                     <li><a style="font-family:'Archivo Black', Helvetica, Arial, sans-serif;" href="https://neverhomenyc.com/about">ABOUT</a></li>
                     <li><a style="font-family:'Archivo Black', Helvetica, Arial, sans-serif;" href="#music">MUSIC</a></li>
@@ -107,10 +108,11 @@
             <element id="music"></element>
             <div class="featuredrelease">
                 <div class="featuredlabel">LATEST RELEASE</div>
-                <a href="https://open.spotify.com/track/4ubj4NDeBt1onuVHGionnz?si=9ca3e9a12f2240c1"><img src="maybebaby_cover.jpg" alt="Maybe Baby"/></a>
+                <a href="https://open.spotify.com/track/3QLeaGUyWHluOooHhaUMiL?si=12c20866c9cf4e33"><img src="easycomeeasygo_cover.jpg" alt="Easy Come, Easy Go"/></a>
             </div>
             <div class="gridcontainer">
                 <a class="griditem" href="https://open.spotify.com/album/6PI0WqJNToRb4B23GjnLSS?si=q7Pm6ST7TJSL8-PnDgW9bQ"><img src="sinzero_cover.webp"/></a>
+                <a class="griditem" href="https://open.spotify.com/track/4ubj4NDeBt1onuVHGionnz?si=9ca3e9a12f2240c1"><img src="maybebaby_cover.jpg"/></a>
                 <a class="griditem" href="https://open.spotify.com/track/7HFVWpJbftMNx5UyxEONvD?si=e1f59bd1872a4830"><img src="megustastu_cover.webp"/></a>
                 <a class="griditem" href="https://open.spotify.com/track/04YNc2KcgYspua5TO9BqIl?si=02eae69fea684bbc"><img src="publicsafety_cover.webp"/></a>
                 <a class="griditem" href="https://open.spotify.com/track/1siaOawzHlExZTxltmC49B?si=635df8fad79b4236"><img src="roundabout_cover.webp"/></a>
@@ -139,6 +141,7 @@
         </div>
     </div>
     <script src="event_scripts.js"></script>
+    <script src="nav_toggle.js"></script>
     <script src="cart_widget.js?v=20260816b"></script>
 </body>
 </html>
